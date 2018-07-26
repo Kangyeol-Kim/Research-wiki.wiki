@@ -18,9 +18,9 @@ Proposed in [Fast R-CNN](https://arxiv.org/abs/1504.08083), region of interest p
 
 3. Finding the largest value in each section
 
-4.Copying these max values to the output buffer
+4. Copying these max values to the output buffer
 
-3. (OUTPUT) Pre-defined size feature maps (e.g. 2 x 2)
+5. (OUTPUT) Pre-defined size feature maps (e.g. 2 x 2)
 
 ### Example
 
