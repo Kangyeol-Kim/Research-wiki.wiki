@@ -4,8 +4,8 @@
 
 **Grasp Theses**
 
-* [Image matting](https://github.com/Kangyeol-Kim/Research-wiki/image_mat)
+* [Image matting](https://github.com/Kangyeol-Kim/Research-wiki/wiki/image_mat)
 
-* [Generative Adversarial Network](https://github.com/Kangyeol-Kim/Research-wiki/gan)
+* [Generative Adversarial Network](https://github.com/Kangyeol-Kim/Research-wiki/wiki/gan)
 
  
