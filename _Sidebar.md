@@ -8,4 +8,4 @@
 
 * [Generative Adversarial Network](https://github.com/Kangyeol-Kim/Research-wiki/wiki/gan)
 
- 
+* [Object Detection](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Object-Detection)
