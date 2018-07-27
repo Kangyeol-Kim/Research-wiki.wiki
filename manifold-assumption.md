@@ -1,6 +1,6 @@
 ### Manifold Learning
 
- Manifold Learning methods is that in many (or most real world) datasets, although points might be in a  high dimensional space(e.g. image 128 x 128), they might actually reside on a lower  dimensional manifold (1-d 100 vector can represent a image if vector passes proper function).
+ Manifold Learning methods is that in many (or most real world) datasets, although points might be in a  high dimensional space(e.g. image 128 x 128), they might actually reside on a lower dimensional manifold (1-d 100 vector can represent a image if vector passes proper function).
 
 <p align='center'>
 <a href="https://imgur.com/ZbUZi3Y"><img src="https://i.imgur.com/ZbUZi3Y.png" title="source: imgur.com" /></a>
