@@ -1,1 +1,1 @@
-* Differentiable Learning-to-Normalize via Switchable Normalization(18/06)[Pdf](https://arxiv.org/abs/1806.10779) [Note](https://github.com/Kangyeol-Kim/Research-wiki/wiki/1806.10779)
+* Differentiable Learning-to-Normalize via Switchable Normalization(18/06)[\[Pdf\]](https://arxiv.org/abs/1806.10779) [\[Note\]](https://github.com/Kangyeol-Kim/Research-wiki/wiki/1806.10779)
