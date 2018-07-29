@@ -10,6 +10,8 @@
 
 * [Object Detection](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Object-Detection)
 
+**Training Techniques**
+
 **Framework**
 
 * [PyTorch](https://github.com/Kangyeol-Kim/Research-wiki/wiki/PyTorch)
