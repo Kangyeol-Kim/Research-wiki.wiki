@@ -10,7 +10,9 @@
 
 * [Object Detection](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Object-Detection)
 
-[**Training Techniques**](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Training-Techniques)
+**Training Techniques**
+
+* [Normalization](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Normalization)
 
 **Framework**
 
