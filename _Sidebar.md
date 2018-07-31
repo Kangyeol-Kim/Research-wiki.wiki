@@ -14,6 +14,8 @@
 
 * [Normalization](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Normalization)
 
+* [Interpolation](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Interpolation)
+
 **Framework**
 
 * [PyTorch](https://github.com/Kangyeol-Kim/Research-wiki/wiki/PyTorch)
