@@ -10,6 +10,8 @@
 
 * [Object Detection](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Object-Detection)
 
+* [Semantic Segmentation](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Semantic-Segmentation)
+
 **Training Techniques**
 
 * [Normalization](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Normalization)
