@@ -1,2 +1,2 @@
-### Year 2015
-* U-Net: Convolutional Networks for Biomedical Image Segmentation [Pdf][\[Note\]](https://github.com/Kangyeol-Kim/Research-wiki/wiki/U-net)[Code]
+* Fully Convolutional NetWorks for Semantic Segmentation [\[Note\]](https://github.com/Kangyeol-Kim/Research-wiki/wiki/FCN)
+* U-Net: Convolutional Networks for Biomedical Image Segmentation [\[Note\]](https://github.com/Kangyeol-Kim/Research-wiki/wiki/U-net)
