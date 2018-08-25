@@ -10,7 +10,7 @@
 * The global context information is given by feature maps extracted by ResNet-101. Sub-region context is given by various sized receptive fields on the top of the feature maps.
 * We can balance global and local information via channel ratio. In this paper, ratio between global and local features is 1:1
 
-[img]
+[[https://github.com/Kangyeol-Kim/Research-wiki/blob/master/asset/pspnet_1.PNG]]
 
 ## Other?
 * They trained ResNet-101 with auxiliary loss in the middle of residual block.
