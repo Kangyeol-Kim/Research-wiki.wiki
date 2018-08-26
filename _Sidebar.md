@@ -12,6 +12,8 @@
 
 * [Semantic Segmentation](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Semantic-Segmentation)
 
+* [Explainable Deep Learning](https://github.com/Kangyeol-Kim/Research-wiki/wiki/XAI)
+
 **Training Techniques**
 
 * [Normalization](https://github.com/Kangyeol-Kim/Research-wiki/wiki/Normalization)
