@@ -6,7 +6,8 @@
 ## How?
 **[Context Encoding Module]**
 * Extracted feature maps from pre-trained model are encoded by *Deep TEN: Texture Encoding Network* to capture the feature statistics as a global semantic context.
-* And then we predict scaling factors of featuremaps as a feedback loop to emphasize or de-emphasize class-dependent featuremaps (similar idea to SE-net)
+* And then we predict scaling factors of featuremaps as a feedback loop to emphasize or de-emphasize class-dependent featuremaps (similar idea to SE-net) <br/>
+
 **[Semantic Encoding Loss]**
 * Forcing the network to understand the global semantic information.
 * The global semantic context vector is also used to make individual predictions for the presences of object categories in the scene and learn with binary cross entropy loss.
